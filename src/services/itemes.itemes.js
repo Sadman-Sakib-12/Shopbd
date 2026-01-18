@@ -3,7 +3,7 @@
 export const getItems = async (params = {}) => {
   try {
     const queryString = new URLSearchParams(params).toString();
-    const url = `${process.env.NEXT_PUBLIC_BASE_URL || "http://localhost:3000"}/api/items${queryString ? `?${queryString}` : ''}`;
+    const url = `${process.env.NEXT_PUBLIC_BASE_URL || "https://shop-app-chi-eight.vercel.app"}/api/items${queryString ? `?${queryString}` : ''}`;
     
     const res = await fetch(url, {
       next: {
@@ -26,7 +26,7 @@ export const getItems = async (params = {}) => {
 export const getSingleItem = async (id) => {
   try {
     const res = await fetch(
-      `${process.env.NEXT_PUBLIC_BASE_URL || "http://localhost:3000"}/api/items/${id}`,
+      `${process.env.NEXT_PUBLIC_BASE_URL || "https://shop-app-chi-eight.vercel.app"}/api/items/${id}`,
       {
         next: {
           revalidate: 60,

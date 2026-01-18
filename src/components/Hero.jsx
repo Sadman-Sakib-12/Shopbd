@@ -42,16 +42,15 @@ const Hero = () => {
         {slides.map((slide, index) => (
           <SwiperSlide key={index}>
             <div className="relative w-full h-full flex items-center justify-center">
-              {/* Background Image with Ken Burns Effect */}
+      
               <div 
                 className="absolute inset-0 z-0 bg-cover bg-center bg-no-repeat transition-transform duration-[7000ms] scale-110 active-slide-zoom"
                 style={{ backgroundImage: `url('${slide.image}')` }}
               >
-                {/* Gradient Overlay for Readability */}
+        
                 <div className="absolute inset-0 bg-gradient-to-r from-black/70 via-black/40 to-transparent"></div>
               </div>
 
-              {/* Hero Content */}
               <div className="container relative z-10 mx-auto px-6 text-left">
                 <div className="max-w-3xl">
                     <h1 className="text-4xl md:text-6xl lg:text-7xl font-extrabold text-white leading-tight mb-6">
@@ -64,16 +63,16 @@ const Hero = () => {
                     </p>
 
                     <div className="flex flex-col sm:flex-row gap-4 justify-start items-center">
-                    <Link href="/shop">
+                    <div>
                         <button className="px-8 py-4 bg-purple-600 text-white font-bold rounded-md transition-all hover:bg-purple-700 hover:shadow-lg hover:shadow-purple-500/30 w-full sm:w-auto">
                         Shop Collection
                         </button>
-                    </Link>
-                    <Link href="/categories">
+                    </div>
+                    <div>
                         <button className="px-8 py-4 bg-transparent border-2 border-white text-white font-bold rounded-md transition-all hover:bg-white hover:text-black w-full sm:w-auto">
                         View Categories
                         </button>
-                    </Link>
+                    </div>
                     </div>
                 </div>
               </div>
@@ -82,7 +81,6 @@ const Hero = () => {
         ))}
       </Swiper>
 
-      {/* Custom Styles */}
       <style jsx global>{`
         .swiper-pagination-bullet { background: white !important; opacity: 0.5; }
         .swiper-pagination-bullet-active { 

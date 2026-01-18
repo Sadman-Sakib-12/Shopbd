@@ -7,7 +7,7 @@ import Providers from "@/lib/providers/Providers";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata = {
-  title: "ShopHub - Your Online Store",
+  title: "Shopbd - Your Online Store",
   description: "Browse and shop quality products",
 };
 

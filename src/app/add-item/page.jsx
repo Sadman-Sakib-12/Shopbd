@@ -23,7 +23,7 @@ export default function AddItemPage() {
 
   const checkAuth = async () => {
     try {
-      const token = document.cookie.split('; ').find(row => row.startsWith('auth-token='));
+      const token = document.cookie.split('; ').find(row => row.startsWith('auth='));
       if (!token) {
         router.push("/login");
       } else {

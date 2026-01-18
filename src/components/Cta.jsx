@@ -5,11 +5,10 @@ import { ArrowRight, ShoppingCart, Sparkles } from 'lucide-react';
 const Cta = () => {
   return (
     <section className="py-8 relative bg-white overflow-hidden">
-      {/* Dynamic Background Gradient */}
+
       <div className="absolute inset-0"></div>
       
-      {/* Abstract Decorative Shapes */}
-   
+
       <div className="container mx-auto px-6  relative z-10">
         <div className="max-w-4xl mx-auto  backdrop-blur-xl border border-white/20 rounded-[3rem] p-10 md:p-20 text-center shadow-2xl">
           <div className="inline-flex items-center gap-2 px-4 text-black py-2 rounded-full   text-sm font-medium mb-8">

@@ -2,12 +2,11 @@ import Image from 'next/image'
 import Link from 'next/link'
 import React from 'react'
 
-export const ShopCard = ({item}) => {
+export const ShopCard = ({ item }) => {
     return (
-        <div> <Link
-            key={item._id}
-            href={`/items/${item._id}`}
-            className="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition transform hover:-translate-y-1"
+        <div
+            
+            className="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition transform hover:-translate-y-1 block"
         >
             <div className="relative h-64">
                 <Image
@@ -33,7 +32,15 @@ export const ShopCard = ({item}) => {
                         {item.category}
                     </span>
                 </div>
+                <div className='mt-4'>
+                    <Link
+                  href={`/items/${item._id}`}
+                        className="bg-blue-600 text-white px-4 py-2 rounded shadow hover:bg-blue-700 transition"
+                    >
+                        View Details
+                    </Link>
+                </div>
             </div>
-        </Link></div>
+        </div>
     )
 }

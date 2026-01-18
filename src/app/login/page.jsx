@@ -27,9 +27,9 @@ export default function LoginPage() {
 
       if (data.success) {
         toast.success("Login successful!");
-        // Cookie is set by server
+     
         router.push("/items");
-        router.refresh(); // Refresh to update auth state
+        router.refresh(); 
       } else {
         toast.error("Invalid credentials. Try: admin@gmail.com / 123456");
       }
@@ -43,7 +43,7 @@ export default function LoginPage() {
   return (
     <div className="min-h-[calc(100vh-200px)] flex items-center justify-center bg-gray-50 py-12 px-4">
       <div className="max-w-md w-full bg-white rounded-lg shadow-lg p-8">
-        <h2 className="text-3xl font-bold text-center mb-8">Login to ShopHub</h2>
+        <h2 className="text-3xl text-gray-600 font-bold text-center mb-8">Login to ShopHub</h2>
         
         <form onSubmit={handleSubmit} className="space-y-6">
           <div>
@@ -54,7 +54,7 @@ export default function LoginPage() {
               type="email"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
-              className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600"
+              className="w-full px-4 py-2 border text-gray-600 border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600"
               required
             />
           </div>
@@ -67,7 +67,7 @@ export default function LoginPage() {
               type="password"
               value={password}
               onChange={(e) => setPassword(e.target.value)}
-              className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600"
+              className="w-full px-4 py-2 border text-gray-600 border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600"
               required
             />
           </div>
